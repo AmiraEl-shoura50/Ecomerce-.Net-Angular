@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Ecomerce.API/Ecomerce.API.csproj" />
+    <Project Path="Ecomerce.core/Ecomerce.core.csproj" />
+    <Project Path="Ecomerce.Infrastructure/Ecomerce.Infrastructure.csproj" />
+  </Folder>
+</Solution>
